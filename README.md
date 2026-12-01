@@ -42,8 +42,8 @@ O restante do repositório é o DIO Agent original.
 1. Instale o **Hermes** seguindo a [documentação oficial](https://hermes-agent.nousresearch.com/docs).
 2. Baixe o projeto:
    ```bash
-   git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-   cd NOME-DO-REPOSITORIO
+   git clone (https://github.com/h1de7/dio-agent-cybersec.git)
+   cd dio-agent-cybersec
    ```
 3. Rode o agente **dentro da pasta do projeto**. Aberto em outro lugar, ele não encontra os arquivos:
    ```bash
