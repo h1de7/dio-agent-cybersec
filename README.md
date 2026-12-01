@@ -145,7 +145,7 @@ Em um cenário de infraestrutura, o agente perguntou o contexto antes de sugerir
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais com fontes citadas |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o portfólio e o GitHub |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda a escolher o próximo passo na Carreira AI Builder |
-| **[Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md)** | **Nova.** Conduz a análise de uma falha de segurança, perguntando o contexto antes |
+| **[Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md)** | **Nova.** Conduz a análise de uma falha de segurança, perguntando o contexto antes | 
 
 ---
 
